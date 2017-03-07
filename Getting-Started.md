@@ -1,7 +1,7 @@
 # Download
-[Download Latest]()
+[Download Latest](https://github.com/tumblenet/tumblenet-css/releases/latest/)
 
-[Other Versions]()
+[Other Versions](https://github.com/tumblenet/tumblenet-css/releases)
 
 # Setup
 ## Project Structure
