@@ -14,4 +14,4 @@ PLACEMENT
 ## dbw
 ## dark-red
 
-[*]:(github.com/tumblenet/tumblenet-css/wiki/WIKI:-Syntax-Key#asterisk)
+[*]:(WIKI:-Syntax-Key#asterisk)
