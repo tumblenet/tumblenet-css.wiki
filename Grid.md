@@ -1,1 +1,1 @@
-Page Coming soon.
+Coming soon.
