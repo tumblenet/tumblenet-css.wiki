@@ -1,5 +1,5 @@
-```html
-<p class"tn-PLACEMENT-ONHOVER-COLOR">
+```
+tn-PLACEMENT-ONHOVER-COLOR
 ```
 #Syntax
 PLACEMENT
