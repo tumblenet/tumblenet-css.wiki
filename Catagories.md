@@ -1,4 +1,5 @@
 * [Class]
+* [Wiki]
 # Class
 [Class]: #class
 * [Colors](Colors)
