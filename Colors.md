@@ -14,4 +14,4 @@ PLACEMENT
 ## dbw
 ## dark-red
 
-[*]: WIKI:-Syntax-Key#asterisk
+[*]: "WIKI:-Syntax-Key#asterisk"
