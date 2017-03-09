@@ -6,4 +6,4 @@
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
-* [WIKI:Syntax](WIKI:Syntax)
+* [WIKI:Syntax Key ](WIKI:Syntax Key)
