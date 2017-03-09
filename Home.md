@@ -1,6 +1,6 @@
 Welcome to the tumblenet-css wiki!
 
-[![GitHub tag](https://img.shields.io/badge/Getting-Started-yellow.svg?style=flat-square&colorA=F44336&colorb=F44336&logoWidth=100)]()
+[![GitHub tag](https://img.shields.io/badge/Getting-Started-yellow.svg?style=flat-square&colorA=F44336&colorB=F44336)]()
 
 
 
