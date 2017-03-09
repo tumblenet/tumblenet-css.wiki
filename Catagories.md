@@ -3,3 +3,7 @@
 [Class]: #class
 * [Colors](Colors)
 * [Container](Container)
+# Wiki
+[Wiki]: #wiki
+* [Home](Home)
+* [WIKI:Syntax](WIKI:Syntax)
