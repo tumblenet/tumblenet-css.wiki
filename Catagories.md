@@ -4,7 +4,7 @@
 # HTML
 [HTML]: #html
 * [Header](Header)
-* [Nav](Nav)
+* [Navigation](Navigation)
 # Class
 [Class]: #class
 * [Colors](Colors)
