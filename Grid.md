@@ -1,4 +1,4 @@
-A grid cosistes of a [row](#row) and a [collumn](#collumn)
+A grid consists of a [row](#row) and a [column](#column).
 ```html
 <div class="tn-row">
    <div class="tn-col-1-2">
@@ -10,6 +10,10 @@ A grid cosistes of a [row](#row) and a [collumn](#collumn)
 </div>
 ```
 # Row
-# Collumn
+```html
+<div class="tn-row"></div>
+```
+A row is just a [container] for all the columns.
+# Column
 # See Also
 * [Content](content)
