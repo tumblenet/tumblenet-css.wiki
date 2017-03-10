@@ -13,4 +13,4 @@
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
-* [wiki-key](wiki key)
+* [wiki key](wiki key)
