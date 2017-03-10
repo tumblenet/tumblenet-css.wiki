@@ -1,4 +1,4 @@
-A grid cosistes of a [row](#row] and a [collumn](#collumn)
+A grid cosistes of a [row](#row) and a [collumn](#collumn)
 ```html
 <div class="tn-row">
    <div class="tn-col-1-2">
