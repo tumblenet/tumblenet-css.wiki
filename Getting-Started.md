@@ -1,5 +1,5 @@
 # Download
-[Download Latest](https://github.com/tumblenet/tumblenet-css/releases/latest/)
+[Download Latest ![GitHub tag](https://img.shields.io/github/release/tumblenet/tumblenet-css.svg?style=flat-square&label=Latest Stable Version)](https://github.com/tumblenet/tumblenet-css/releases/latest/)
 
 [Other Versions](https://github.com/tumblenet/tumblenet-css/releases)
 
