@@ -1,6 +1,7 @@
 * [Class]
 * [Wiki]
 * [HTML]
+* [Other]
 # HTML
 [HTML]: #html
 * [Header](Header)
@@ -10,6 +11,9 @@
 * [Colors](Colors)
 * [Container](Container)
 * [Grid](Grid)
+#Other
+[Other]: #other
+* [Getting Started](Getting Started)
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
