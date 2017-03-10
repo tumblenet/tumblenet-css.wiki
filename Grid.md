@@ -13,7 +13,8 @@ A grid consists of a [row](#row) and a [column](#column).
 ```html
 <div class="tn-row"></div>
 ```
-A row is just a container for all the columns.
+A row is just a [container] for all the columns.
 # Column
 # See Also
-* [Content](content)
+* [Container]
+[Container]: container
