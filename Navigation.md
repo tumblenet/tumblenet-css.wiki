@@ -1,4 +1,3 @@
-Coming soon
 ```html
 <nav>
   <ul class="tn-row tn-nav">
