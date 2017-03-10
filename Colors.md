@@ -30,4 +30,4 @@ The classic TumbleGamer Yellow
 [*]: /tumblenet/tumblenet-css/wiki/WIKI:-Syntax-Key#asterisk
 
 # External Links
-[All Colors](https://tumblenet.github.io/tumblenet-css/colors-test/)
+* [All Colors](https://tumblenet.github.io/tumblenet-css/colors-test/)
