@@ -19,3 +19,5 @@ To make a collum you just make a fraction but instead of the form `3/4` you do t
 # See Also
 * [Container]
 [Container]: container
+
+# All Grid Permutations
