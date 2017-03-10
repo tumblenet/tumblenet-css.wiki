@@ -1,4 +1,4 @@
-Headers are usefull to put at the top of websites aund they usually contain a [Nav bar](navigation) for navigation.
+Headers are useful to put at the top of websites and they usually contain a [Nav bar](navigation) for navigation.
 ```html
 <header class="tn-header">
   <div class="tn-row tn-container">
@@ -9,3 +9,5 @@ Headers are usefull to put at the top of websites aund they usually contain a [N
   </div>
 </header>
 ```
+
+This is how to setup the header, you can also add [colors](colors) to personalise.
