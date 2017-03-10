@@ -4,6 +4,7 @@
 [Class]: #class
 * [Colors](Colors)
 * [Container](Container)
+* [Grid](Grid)
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
