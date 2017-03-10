@@ -27,7 +27,7 @@ The classic TumbleGamer Yellow
 ## dark-red
 [#](http://www.color-hex.com/color/)
 
-[*]: /tumblenet/tumblenet-css/wiki/wiki-key#asterisk
+[*]: wiki-key#asterisk
 
 # External Links
 * [All Colors](https://tumblenet.github.io/tumblenet-css/colors-test/)
