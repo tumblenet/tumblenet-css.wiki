@@ -13,4 +13,4 @@
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
-* [WIKI: Syntax Key](wiki:-syntax-key)
+* [wiki:-syntax-key](wiki:-syntax-key)
