@@ -10,4 +10,4 @@ Headers are useful to put at the top of websites and they usually contain a [Nav
 </header>
 ```
 
-This is how to setup the header, you can also add [colors](colors) to personalise.
+This is how to setup the header, you can also add [colors](colors) to personalise and you can use a [grid](grid) to neatly organise it. 
