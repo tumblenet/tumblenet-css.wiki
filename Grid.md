@@ -16,8 +16,12 @@ A grid consists of a [row](#row) and a [column](#column).
 A row is just a [container] for all the columns.
 # Column
 To make a collum you just make a fraction but instead of the form `3/4` you do this form `3-4` and you add it on the end of `tn-col-`.
+
+# All Grid Permutations
+[![](tumblenet-css/_wiki/img/screencapture-tumblenet-github-io-tumblenet-css-grid-test-1489140681524.png)](https://tumblenet.github.io/tumblenet-css/grid-test/)
+
 # See Also
 * [Container]
 [Container]: container
 
-# All Grid Permutations
+
