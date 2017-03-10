@@ -5,6 +5,21 @@
 
 # Setup
 ## Project Structure
+```
+ MyWebsite/
+  |--css/
+  |  |--tumblenet.min.css
+  |  |--normalize.css
+  |
+  |--fonts/
+  |  |--roboto/
+  |  |--Oswald/
+  |
+  |--js/
+  |  |--tumblenet.js
+  |
+  |--index.html
+```
 ## HTML Setup
 ```html
 <!DOCTYPE html>
