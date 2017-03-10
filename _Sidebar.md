@@ -1,7 +1,3 @@
-[![GitHub tag](https://img.shields.io/badge/Get-Started-yellow.svg?style=flat-square&colorA=F44336&colorB=F44336)](Getting-Started)
-
-
-
 [![GitHub tag](https://img.shields.io/github/downloads/tumblenet/tumblenet-css/total.svg?style=flat-square&label=Downloads)]()
 
 [![GitHub tag](https://img.shields.io/github/release/tumblenet/tumblenet-css.svg?style=flat-square&label=Working-Version)]()
