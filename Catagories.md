@@ -1,3 +1,4 @@
+### Categories
 * [HTML]
 * [Class]
 * [Other]
@@ -12,7 +13,7 @@
 * [Colors](Colors)
 * [Container](Container)
 * [Grid](Grid)
-#Other
+# Other
 [Other]: #other
 * [Getting Started](Getting Started)
 # Wiki
