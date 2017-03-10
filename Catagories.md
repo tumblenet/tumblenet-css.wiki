@@ -1,7 +1,8 @@
-* [Class]
-* [Wiki]
 * [HTML]
+* [Class]
 * [Other]
+* [Wiki]
+
 # HTML
 [HTML]: #html
 * [Header](Header)
