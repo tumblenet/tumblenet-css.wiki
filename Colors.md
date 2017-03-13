@@ -1,10 +1,10 @@
 ```
-tn-PLACEMENT-ONHOVER-COLOR
+tn-SELECTOR-color-ONHOVER-COLOR
 ```
 #Syntax
 
-* PLACEMENT
-`background` or `text`
+* [SELECTOR]()
+`element` or `text`
 * [*] ONHOVER
 wheather the colour should be applied when the user has the mose over the object.
 * COLOR
@@ -19,13 +19,13 @@ select a color from [here](#colors)
 [#f44336](http://www.color-hex.com/color/f44336)
 ## tumblegamer
 The classic TumbleGamer Yellow
-[#](http://www.color-hex.com/color/)
+[#FFC107](http://www.color-hex.com/color/FFC107)
 ## tumblenethelp
-[#](http://www.color-hex.com/color/)
+[#03A9F4](http://www.color-hex.com/color/03A9F4)
 ## dbw
-[#](http://www.color-hex.com/color/)
+[#9E9E9E](http://www.color-hex.com/color/9E9E9E)
 ## dark-red
-[#](http://www.color-hex.com/color/)
+[#D32F2F](http://www.color-hex.com/color/D32F2F)
 
 [*]: wiki-key#asterisk
 
