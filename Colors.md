@@ -1,8 +1,8 @@
+
+#Syntax
 ```
 tn-SELECTOR-color-ONHOVER-COLOR
 ```
-#Syntax
-
 * SELECTOR
 >
 > [see list of selectors](list-of-selectors)
