@@ -8,4 +8,5 @@
 * [List of pages](Catagories)
 * [Grid](Grid)
 * [Colors](Colors)
+* [Selectors](Selectors)
 * [Class-hierarchy](Class-hierarchy)
