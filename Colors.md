@@ -1,4 +1,4 @@
-
+![All Colors](https://github.com/tumblenet/tumblenet-css/raw/master/_wiki/img/colors.PNG)
 #Syntax
 ```
 tn-SELECTOR-color-ONHOVER-COLOR
