@@ -9,5 +9,5 @@ CSS Framework established
 * [navbar support](https://github.com/tumblenet/tumblenet-css/wiki/Navagation)
 * [Documentation](https://github.com/tumblenet/tumblenet-css/wiki) started
 
-![GitHub tag](https://img.shields.io/github/downloads/tumblenet/tumblenet-css/v0.0-alpha/total.svg?style=flat-square)
 [Download](https://github.com/tumblenet/tumblenet-css/releases/tag/v0.0-alpha)
+![GitHub tag](https://img.shields.io/github/downloads/tumblenet/tumblenet-css/v0.0-alpha/total.svg?style=flat-square)
