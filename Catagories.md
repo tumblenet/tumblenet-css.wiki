@@ -16,7 +16,7 @@
 * [Grid](Grid)
 # Lists
 [Lists]: #Lists
-* [List of selectors](List of Selectors)
+* [Selectors](Selectors)
 # Other
 [Other]: #other
 * [Getting Started](Getting Started)
