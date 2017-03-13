@@ -2,7 +2,8 @@
 `tn-[SELECTOR]-align-[DIRECTION]`
 * SELECTOR
 >
-> [see a list of sectors](List-of-selectors)
+> [see a list of sectors](List-of-selectors)]
+
 * DIRECTION
 >
 > Left, right or, center
