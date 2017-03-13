@@ -4,20 +4,20 @@ tn-SELECTOR-color-ONHOVER-COLOR
 #Syntax
 
 * SELECTOR
-
-[see list of elements]()
+>
+> [see list of elements]()
 
 * `color`
-
-This is important so you can say that your changing the color.
+>
+> This is important so you can say that your changing the color.
 
 * [*] ONHOVER
-
-wheather the colour should be applied when the user has the mose over the object.
+>
+> wheather the colour should be applied when the user has the mose over the object.
 
 * COLOR
-
-select a color from [here](#colors)
+>
+> select a color from [here](#colors)
 
 # Colors
 ## black
