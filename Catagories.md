@@ -7,6 +7,7 @@
 # HTML
 [HTML]: #html
 * [Header](Header)
+* [Footer](Footer)
 * [Navigation](Navigation)
 # Class
 [Class]: #class
