@@ -1,3 +1,4 @@
+
 tn
 > -element
 >> -align
@@ -30,24 +31,14 @@ tn
 
 
 
-> -[container](https://github.com/tumblenet/tumblenet-css/wiki/Container)
+> -[Container](Container)
 
+> -[Header](Header)
+> -[Main](Main)
+> -[footer](Footer)
 
-
-> -[header](https://github.com/tumblenet/tumblenet-css/wiki/Header)
-
-
-
-> -main
-
-
-
-> -footer
-
-
-
-> -nav
->> -item
+> -[nav](Navagaion)
+>> -[item](Navagaion)
 
 
 
