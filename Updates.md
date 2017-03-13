@@ -1,0 +1,10 @@
+# v0.0alpha
+CSS Framework established
+* [Grid system](https://github.com/tumblenet/tumblenet-css/wiki/Grid)
+* [colour system](https://github.com/tumblenet/tumblenet-css/wiki/Colors)
+  * ability to easily add new colours
+* [Alignment of items and text](https://github.com/tumblenet/tumblenet-css/wiki/alignment)
+* normalise.css
+* [footer at bottom](https://github.com/tumblenet/tumblenet-css/wiki/footer)
+* [navbar support](https://github.com/tumblenet/tumblenet-css/wiki/Navagation)
+* [Documentation](https://github.com/tumblenet/tumblenet-css/wiki) started
