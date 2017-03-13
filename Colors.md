@@ -5,7 +5,7 @@ tn-SELECTOR-color-ONHOVER-COLOR
 
 * SELECTOR
 >
-> [see list of elements]()
+> [see list of selectors](list-of-selectors)
 
 * `color`
 >
