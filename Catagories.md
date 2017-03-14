@@ -19,8 +19,8 @@
 * [Selectors](Selectors)
 # Other
 [Other]: #other
-* [Getting Started](Getting Started)
+* [Getting Started](Getting-Started)
 # Wiki
 [Wiki]: #wiki
 * [Home](Home)
-* [wiki key](wiki key)
+* [wiki key](wiki-key)
