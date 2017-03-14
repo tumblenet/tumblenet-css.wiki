@@ -19,6 +19,7 @@
 # Lists
 [Lists]: #Lists
 * [Selectors](Selectors)
+* [Updates](Updates)
 # Other
 [Other]: #other
 * [Getting Started](Getting-Started)
