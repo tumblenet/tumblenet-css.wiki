@@ -1,5 +1,5 @@
 # v0.1-alpha
-* [Class Hierarchy standed](Class Hierarchy)
+* [Class Hierarchy standed](Class+Hierarchy)
 * [New Updates Page](Updates)
 
 [Download](https://github.com/tumblenet/tumblenet-css/releases/tag/v0.1-alpha)
