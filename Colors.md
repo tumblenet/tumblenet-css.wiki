@@ -17,24 +17,7 @@ tn-SELECTOR-color-ONHOVER-COLOR
 
 * COLOR
 >
-> select a color from [here](#colors)
-
-# Colors
-## black
-[#000000](http://www.color-hex.com/color/000000)
-## white
-[#ffffff](http://www.color-hex.com/color/ffffff)
-## tumblenet
-[#f44336](http://www.color-hex.com/color/f44336)
-## tumblegamer
-The classic TumbleGamer Yellow
-[#FFC107](http://www.color-hex.com/color/FFC107)
-## tumblenethelp
-[#03A9F4](http://www.color-hex.com/color/03A9F4)
-## dbw
-[#9E9E9E](http://www.color-hex.com/color/9E9E9E)
-## dark-red
-[#D32F2F](http://www.color-hex.com/color/D32F2F)
+> select a color from [here](https://tumblenet.github.io/tumblenet-css/colors-test/)
 
 [*]: wiki-key#asterisk
 
