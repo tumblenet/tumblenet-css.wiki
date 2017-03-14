@@ -15,7 +15,7 @@
 * [Container](Container)
 * [Grid](Grid)
 * [Alignment](Alignment)
-* [Class hierarchy](Class hierarchy)
+* [Class-hierarchy](Class-hierarchy)
 # Lists
 [Lists]: #Lists
 * [Selectors](Selectors)
