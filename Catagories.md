@@ -14,6 +14,7 @@
 * [Colors](Colors)
 * [Container](Container)
 * [Grid](Grid)
+* [Alignment](Alignment)
 # Lists
 [Lists]: #Lists
 * [Selectors](Selectors)
