@@ -11,11 +11,11 @@
 * [Navigation](Navigation)
 # Class
 [Class]: #class
+* [Alignment](Alignment)
+* [Class-hierarchy](Class-hierarchy)
 * [Colors](Colors)
 * [Container](Container)
 * [Grid](Grid)
-* [Alignment](Alignment)
-* [Class-hierarchy](Class-hierarchy)
 # Lists
 [Lists]: #Lists
 * [Selectors](Selectors)
