@@ -31,7 +31,6 @@
       <!-- Stylesheets -->
       <link rel="stylesheet" href="https://tumblenet.github.io/tumblenet-css/css/normalize.css">
       <link rel="stylesheet" href="https://tumblenet.github.io/tumblenet-css/css/tumblenet.min.css">
-      <link rel="import" href="https://tumblenet.github.io/tumblenet-css/css/tumblenet-import.html">
    </head>
 
    <body>
