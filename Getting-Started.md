@@ -1,5 +1,6 @@
 # Download
 [Download Latest ![GitHub tag](https://img.shields.io/github/release/tumblenet/tumblenet-css.svg?style=flat-square)](https://github.com/tumblenet/tumblenet-css/releases/latest/)
+(please do not download yet as i have not submitted any that jekyll has expanded)
 
 [Other Versions](https://github.com/tumblenet/tumblenet-css/releases)
 
@@ -28,8 +29,8 @@
       <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
       <!-- Stylesheets -->
-      <link rel="stylesheet" href="/css/normalize.css">
-      <link rel="stylesheet" href="/css/tumblenet.min.css">
+      <link rel="stylesheet" href="https://tumblenet.github.io/tumblenet-css/css/normalize.css">
+      <link rel="stylesheet" href="https://tumblenet.github.io/tumblenet-css/css/tumblenet.min.css">
    </head>
 
    <body>
