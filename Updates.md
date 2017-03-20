@@ -2,6 +2,8 @@
 * Travis Deploy Removed
 # v0.2-alpha
 * All [colors](Colors) added.
+# v0.1.1-alpha
+* All test statements removed
 # v0.1-alpha
 * [Class Hierarchy standed](Class+Hierarchy)
 * [New Updates Page](Updates)
