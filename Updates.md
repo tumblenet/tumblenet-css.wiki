@@ -1,3 +1,5 @@
+# v0.2.1-alpha
+* Travis Deploy Removed
 # v0.2-alpha
 * All [colors](Colors) added.
 # v0.1-alpha
